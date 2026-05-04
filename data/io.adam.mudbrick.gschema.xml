@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="mudbrick">
+	<schema id="io.adam.mudbrick" path="/io/adam/mudbrick/">
+	</schema>
+</schemalist>

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Mudbrick
+Exec=Mudbrick
+Icon=io.adam.mudbrick
+Terminal=false
+Type=Application
+Categories=Utility;
+Keywords=GTK;
+StartupNotify=true
+DBusActivatable=true
